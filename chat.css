@@ -1,0 +1,65 @@
+/* ====================================
+   CHAT.CSS - Chat con IA
+   ==================================== */
+
+.chat-wrapper {
+    max-width: 900px;
+    margin: 3rem auto;
+    background: white;
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+}
+
+#messages {
+    flex: 1;
+    padding: 2rem;
+    overflow-y: auto;
+    background: #f8f9fa;
+}
+
+.message {
+    max-width: 70%;
+    padding: 1rem 1.5rem;
+    border-radius: 20px;
+    margin-bottom: 1.5rem;
+    line-height: 1.5;
+}
+
+.message.user {
+    background: var(--primary);
+    color: var(--dark);
+    align-self: flex-end;
+    border-bottom-right-radius: 5px;
+}
+
+.message.bot {
+    background: #e9ecef;
+    color: var(--text);
+    align-self: flex-start;
+    border-bottom-left-radius: 5px;
+}
+
+.chat-input {
+    padding: 1.5rem;
+    border-top: 1px solid #eee;
+    display: flex;
+    gap: 1rem;
+    background: white;
+}
+
+#msg-input {
+    flex: 1;
+    padding: 1rem 1.5rem;
+    border: 1px solid #ddd;
+    border-radius: 50px;
+    font-size: 1rem;
+}
+
+#msg-input:focus {
+    outline: none;
+    border-color: var(--primary);
+}

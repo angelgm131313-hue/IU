@@ -1,0 +1,29 @@
+/* ====================================
+   DASHBOARD.CSS - Panel del usuario
+   ==================================== */
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2.5rem;
+    margin: 3rem 0;
+}
+
+.stat-card {
+    background: white;
+    padding: 2.5rem;
+    border-radius: var(--radius);
+    text-align: center;
+    box-shadow: var(--shadow);
+}
+
+.stat-card h3 {
+    color: var(--text-light);
+    margin-bottom: 1rem;
+}
+
+.stat-card h2 {
+    font-size: 3rem;
+    color: var(--primary);
+    margin: 0.5rem 0;
+}

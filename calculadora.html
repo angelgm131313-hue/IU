@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Ahorro Solar - TuLuz</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/calculadora.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo"><span>TuLuz</span> TuLuz</div>
+            <nav class="nav-links">
+                <a href="dashboard.html" class="active">Feed</a>
+                <a href="calculadora.html">Calculadora</a>
+                <a href="soporte.html">Soporte</a>
+                <a href="consejos.html">Consejos</a>
+            </nav>
+            <div class="auth-buttons" id="auth-buttons"></div>
+        </div>
+    </header>
+
+    <main class="container" style="padding:60px 0; max-width:900px;">
+        <h1 style="text-align:center; margin-bottom:40px;">Calculadora de Ahorro Solar</h1>
+        <p style="text-align:center; color:var(--text-light); margin-bottom:40px;">Descubre cuánto puedes ahorrar con energía solar en México. Usa los sliders o ingresa valores manualmente.</p>
+
+        <div class="calculator-card">
+            <div class="header">
+                <div class="title-group">
+                    <span class="icon-sun"></span>
+                    <h3>Calcula tu ahorro</h3>
+                </div>
+                <button class="close-btn">×</button>
+            </div>
+
+            <div class="sliders">
+                <div class="slider-item">
+                    <label for="consumption" title="Tu consumo mensual en kWh. Puedes sacarlo de tu recibo de CFE.">Consumo mensual (kWh)</label>
+                    <div style="display:flex; gap:10px;">
+                        <input type="range" class="slider" id="consumption" min="100" max="2000" value="500">
+                        <input type="number" id="consumption-input" min="100" max="2000" value="500" style="width:100px; padding:8px; border-radius:8px; border:1px solid #ddd;">
+                    </div>
+                    <span id="val-consumption">500</span>
+                </div>
+
+                <div class="slider-item">
+                    <label for="size" title="Tamaño del sistema en kW. Recomendamos 4-6 kW para hogares promedio. Consulta con un asesor para estimación precisa.">Tamaño del sistema (kW)</label>
+                    <div style="display:flex; gap:10px;">
+                        <input type="range" class="slider" id="size" min="1" max="20" value="5" step="0.5">
+                        <input type="number" id="size-input" min="1" max="20" value="5" step="0.5" style="width:100px; padding:8px; border-radius:8px; border:1px solid #ddd;">
+                    </div>
+                    <span id="val-size">5</span>
+                </div>
+
+                <div class="slider-item">
+                    <label for="sun" title="Horas de sol diarias promedio en tu zona. En México varía de 4-7 horas. Puedes sacar este valor de mapas solares como Global Solar Atlas o tu recibo CFE.">Horas de sol diarias</label>
+                    <div style="display:flex; gap:10px;">
+                        <input type="range" class="slider" id="sun" min="3" max="8" value="5" step="0.1">
+                        <input type="number" id="sun-input" min="3" max="8" value="5" step="0.1" style="width:100px; padding:8px; border-radius:8px; border:1px solid #ddd;">
+                    </div>
+                    <span id="val-sun">5.0</span>
+                </div>
+            </div>
+
+            <div id="results" style="display:block; padding:2rem;">
+                <div class="bill-comparison">
+                    <div class="bill">
+                        <span>Factura actual</span>
+                        <strong id="bill-current">0</strong>
+                    </div>
+                    <div class="bill">
+                        <span>Con solar</span>
+                        <strong id="bill-solar">0</strong>
+                    </div>
+                </div>
+
+                <div class="savings-highlight">
+                    <p id="reduction-text">Reducción del 0%</p>
+                    <h2 id="monthly-savings">0</h2>
+                    <span>ahorro mensual</span>
+                    <p id="yearly-savings">0</p>
+                    <span>ahorro anual</span>
+                </div>
+
+                <div class="system-specs">
+                    <div class="spec">
+                        <strong id="panels">0</strong>
+                        <span>Paneles necesarios</span>
+                    </div>
+                    <div class="spec">
+                        <strong id="power">0 kW</strong>
+                        <span>Potencia total</span>
+                    </div>
+                    <div class="spec">
+                        <strong id="payback">0 años</strong>
+                        <span>Retorno de inversión</span>
+                    </div>
+                    <div class="spec">
+                        <strong id="co2">0 ton</strong>
+                        <span>CO2 evitado/año</span>
+                    </div>
+                </div>
+
+                <div class="progress-section">
+                    <div class="progress-bar">
+                        <div id="progress-fill" class="progress-fill"></div>
+                    </div>
+                </div>
+
+                <div class="actions">
+                    <div class="actions" style="text-align:center; margin-top:60px;">
+    <a href="planes.html" class="btn-primary" style="padding:1.3rem 3.5rem; font-size:1.5rem; border-radius:50px; box-shadow:0 10px 30px rgba(247,183,49,0.4);">
+        Ver Planes Disponibles
+    </a>
+</div>
+                    <button class="btn-secondary">Contactar Asesor</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sección de explicación -->
+        <section style="margin-top:50px; padding:30px; background:white; border-radius:16px; box-shadow:var(--shadow);">
+            <h2 style="text-align:center; margin-bottom:20px;">¿Cómo funciona la calculadora?</h2>
+            <p>Esta herramienta estima tu ahorro basado en datos reales de CFE México 2025. Ingresa tu consumo del recibo, el tamaño del sistema que deseas y las horas de sol de tu zona (usa herramientas como Global Solar Atlas). Los cálculos incluyen factura actual, paneles necesarios (basado en 450W por panel), ahorro porcentual (hasta 92%), retorno de inversión y reducción de CO2.</p>
+            <p>Recuerda: Estos son estimados. Para un análisis preciso, contacta a un asesor.</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 TuLuz. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/auth.js"></script>
+    <script src="js/calculadora.js"></script>
+</body>
+</html>

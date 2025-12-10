@@ -1,0 +1,276 @@
+/* ==========================================
+   PLANES.CSS — TuLuz Energía Solar 2025
+   Exactamente como en la imagen
+   ========================================== */
+
+.planes-hero {
+    padding: 100px 0px 0;
+    background: linear-gradient(135deg, #fff8e1, #f9f9f9);
+    text-align: center;
+}
+
+.planes-hero h1 {
+    font-size: 3.4rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    color: #2c3e50;
+}
+
+.planes-hero p {
+    font-size: 1.5rem;
+    color: #555;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* TABLA DE COMPARACIÓN */
+.comparison-section {
+    padding: 80px 20px;
+    background: #fff;
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+    margin: 0 auto;
+    max-width: 1000px;
+}
+
+.comparison-table th {
+    background: #f8f9fa;
+    padding: 22px 20px;
+    text-align: center;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #2c3e50;
+}
+
+.comparison-table th:nth-child(3) {
+    background: #fff9c4;
+    font-size: 1.5rem;
+}
+
+.comparison-table th small {
+    display: block;
+    color: #f7b731;
+    font-weight: 800;
+    margin-top: 5px;
+}
+
+.comparison-table td {
+    padding: 20px;
+    text-align: center;
+    font-size: 1.15rem;
+    border-bottom: 1px solid #eee;
+}
+
+.comparison-table td:first-child {
+    text-align: left;
+    background: #f8f9fa;
+    font-weight: 600;
+    width: 35%;
+}
+
+.comparison-table .highlight {
+    background: #fffde7 !important;
+    font-weight: 800;
+    font-size: 1.8rem;
+    color: #f7b731;
+}
+
+.comparison-table .check {
+    color: #27ae60;
+    font-weight: 800;
+    font-size: 1.6rem;
+}
+
+.comparison-table .cross {
+    color: #ccc;
+    font-size: 1.4rem;
+}
+
+/* BLOQUE DE CONFIANZA */
+.trust-section {
+    padding: 90px 20px;
+    background: #f8f9fa;
+    text-align: center;
+}
+
+.trust-section h2 {
+    font-size: 2.8rem;
+    margin-bottom: 50px;
+    color: #2c3e50;
+}
+
+.trust-stats {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5rem;
+    font-size: 1.3rem;
+}
+
+.trust-stats div {
+    min-width: 180px;
+}
+
+.trust-stats span {
+    display: block;
+    font-size: 4.8rem;
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+
+.trust-stats .primary { color: #f7b731; }
+.trust-stats .success { color: #27ae60; }
+
+/* TARJETAS DE PLANES */
+.planes-grid {
+    padding: 100px 20px;
+    background: white;
+}
+
+.planes-grid .container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 3rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.plan-card {
+    background: white;
+    border-radius: 24px;
+    padding: 3rem 2rem;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+    border: 3px solid transparent;
+    transition: all 0.4s ease;
+}
+
+.plan-card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 25px 60px rgba(0,0,0,0.15);
+}
+
+.plan-card.premium {
+    border-color: #f7b731;
+    transform: scale(1.08);
+    position: relative;
+    z-index: 10;
+    box-shadow: 0 30px 70px rgba(247,183,49,0.3);
+}
+
+.plan-card.premium::before {
+    content: "MÁS POPULAR";
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #f7b731;
+    color: #2c3e50;
+    padding: 10px 40px;
+    border-radius: 50px;
+    font-weight: 800;
+    font-size: 1.1rem;
+}
+
+.plan-card h3 {
+    font-size: 2.2rem;
+    margin-bottom: 1.5rem;
+    color: #2c3e50;
+}
+
+.plan-card .price {
+    font-size: 5rem;
+    font-weight: 900;
+    color: #f7b731;
+    margin: 1.5rem 0;
+}
+
+.plan-card .price span {
+    font-size: 2rem;
+    color: #666;
+}
+
+.plan-card ul {
+    list-style: none;
+    text-align: left;
+    margin: 2.5rem 0;
+    line-height: 2.4;
+    font-size: 1.15rem;
+}
+
+.plan-card ul li::before {
+    content: "•";
+    color: #f7b731;
+    font-weight: bold;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+}
+
+.plan-card .btn-primary {
+    background: #f7b731;
+    color: #2c3e50;
+    padding: 1.1rem 2.5rem;
+    border-radius: 50px;
+    font-size: 1.3rem;
+    font-weight: 700;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 1.5rem;
+    transition: all 0.3s;
+}
+
+.plan-card.premium .btn-primary {
+    background: white;
+    color: #f7b731;
+    border: 3px solid #f7b731;
+}
+
+.plan-card .btn-primary:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(247,183,49,0.4);
+}
+
+/* CTA FINAL */
+.cta-final {
+    padding: 120px 20px;
+    background: #f7b731;
+    color: #2c3e50;
+    text-align: center;
+}
+
+.cta-final h2 {
+    font-size: 3.2rem;
+    margin-bottom: 20px;
+}
+
+.cta-final p {
+    font-size: 1.6rem;
+    margin-bottom: 40px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.cta-final .btn-primary {
+    background: white;
+    color: #f7b731;
+    padding: 1.4rem 4rem;
+    font-size: 1.5rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .comparison-table { font-size: 0.95rem; }
+    .trust-stats { gap: 3rem; }
+    .planes-grid .container { grid-template-columns: 1fr; }
+    .plan-card.premium { transform: none; }
+}

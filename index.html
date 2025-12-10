@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TuLuz - Energía Solar en Cuajimalpa, CDMX</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo"><span>TuLuz</span> TuLuz</div>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Inicio</a>
+                <a href="planes.html">Planes</a>
+                <a href="calculadora.html">Calculadora</a>
+                <a href="quienes-somos.html">Quiénes somos</a>
+            </nav>
+            <div class="auth-buttons" id="auth-buttons">
+                <a href="login.html" class="btn btn-login">Iniciar sesión</a>
+                <a href="registro.html" class="btn btn-register">Registrarse</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container">
+            <h1>Energía solar limpia y accesible en Cuajimalpa</h1>
+            <p style="font-size:1.4rem; max-width:800px; margin:20px auto;">
+                Ahorra hasta el <strong>92% en tu recibo de luz</strong> con paneles solares instalados en tu hogar de Cuajimalpa de Morelos, CDMX.
+            </p>
+            <a href="calculadora.html" class="btn-primary">Calcular mi ahorro gratis</a>
+        </div>
+    </section>
+
+    <!-- MAPA DE MÉXICO -->
+    <section class="solar-potential" style="padding:80px 0; background:#f9f9f9;">
+        <div class="container">
+            <h2 style="text-align:center; margin-bottom:40px; font-size:2.5rem;">
+                México: Uno de los países con más sol del mundo
+            </h2>
+            <p style="text-align:center; max-width:900px; margin:0 auto 40px; font-size:1.2rem; color:#555;">
+                Recibimos en promedio <strong>5.5 kWh/m²/día</strong> de radiación solar — ¡más que Alemania!
+            </p>
+
+            <div style="text-align:center; margin:40px 0;">
+                <img src="img/mapa.jpg" 
+                     alt="Mapa de radiación solar en México"
+                     style="max-width:100%; height:auto; border-radius:16px; box-shadow:0 10px 30px rgba(0,0,0,0.1);">
+                <p style="margin-top:15px; color:#666; font-style:italic;">
+                    Fuente: CONUEE - Gobierno de México
+                </p>
+            </div>
+
+            <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:30px; margin-top:50px;">
+                <div style="background:white; padding:30px; border-radius:16px; text-align:center; box-shadow:0 8px 25px rgba(0,0,0,0.08);">
+                    <h3 style="color:var(--primary); font-size:2rem;">5.5 kWh/m²/día</h3>
+                    <p>Promedio nacional</p>
+                </div>
+                <div style="background:white; padding:30px; border-radius:16px; text-align:center; box-shadow:0 8px 25px rgba(0,0,0,0.08);">
+                    <h3 style="color:var(--primary); font-size:2rem;">+5 horas</h3>
+                    <p>de sol efectivo en CDMX</p>
+                </div>
+                <div style="background:white; padding:30px; border-radius:16px; text-align:center; box-shadow:0 8px 25px rgba(0,0,0,0.08);">
+                    <h3 style="color:var(--primary); font-size:2rem;">92%</h3>
+                    <p>máximo ahorro posible</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BENEFICIOS EN CUAJIMALPA -->
+    <section class="local-benefits" style="padding:80px 0;">
+        <div class="container">
+            <h2 style="text-align:center; margin-bottom:50px; font-size:2.5rem;">
+                ¿Por qué es perfecto el sol en Cuajimalpa de Morelos?
+            </h2>
+
+            <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:35px;">
+                <div style="background:white; padding:35px; border-radius:16px; box-shadow:var(--shadow); text-align:center;">
+                    <div style="font-size:4rem; margin-bottom:20px;"></div>
+                    <h3>Altitud ideal (2,700 m)</h3>
+                    <p>Menos nubes y más radiación directa. TuLuz aprovecha al máximo cada rayo de sol.</p>
+                </div>
+                <div style="background:white; padding:35px; border-radius:16px; box-shadow:var(--shadow); text-align:center;">
+                    <div style="font-size:4rem; margin-bottom:20px;"></div>
+                    <h3>Ahorro real desde el día 1</h3>
+                    <p>Familias en Cuajimalpa ahorran entre $1,800 y $4,500 al mes.</p>
+                </div>
+                <div style="background:white; padding:35px; border-radius:16px; box-shadow:var(--shadow); text-align:center;">
+                    <div style="font-size:4rem; margin-bottom:20px;"></div>
+                    <h3>Cuidas el planeta</h3>
+                    <p>Un hogar promedio evita 4 toneladas de CO₂ al año.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CÓMO FUNCIONA -->
+    <section class="how-it-works" style="padding:80px 0; background:#fff;">
+        <div class="container">
+            <h2 style="text-align:center; margin-bottom:50px; font-size:2.5rem;">
+                ¿Cómo funciona la energía solar? (Es súper simple)
+            </h2>
+
+            <div style="text-align:center; margin-bottom:50px;">
+                <img src="img/esquema.webp" 
+                     alt="Diagrama de cómo funcionan los paneles solares en casa"
+                     style="max-width:100%; height:auto; border-radius:16px; box-shadow:0 10px 30px rgba(0,0,0,0.1);">
+            </div>
+
+            <ol style="max-width:900px; margin:0 auto; counter-reset:step; font-size:1.2rem; line-height:1.8;">
+                <li style="padding-left:3.5rem; position:relative; margin-bottom:2rem;">
+                    <span style="position:absolute; left:0; background:var(--primary); color:var(--dark); width:2.5rem; height:2.5rem; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:700;">1</span>
+                    <strong>Los paneles capturan la luz del sol</strong> y generan electricidad limpia.
+                </li>
+                <li style="padding-left:3.5rem; position:relative; margin-bottom:2rem;">
+                    <span style="position:absolute; left:0; background:var(--primary); color:var(--dark); width:2.5rem; height:2.5rem; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:700;">2</span>
+                    <strong>El inversor convierte</strong> la electricidad para usarla en casa.
+                </li>
+                <li style="padding-left:3.5rem; position:relative; margin-bottom:2rem;">
+                    <span style="position:absolute; left:0; background:var(--primary); color:var(--dark); width:2.5rem; height:2.5rem; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:700;">3</span>
+                    <strong>¡Tú usas tu energía gratis!</strong> 
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section style="padding:100px 0; background:var(--primary); color:var(--dark); text-align:center;">
+        <div class="container">
+            <h2 style="font-size:3rem; margin-bottom:20px;">
+                ¿Vives en Cuajimalpa o CDMX?
+            </h2>
+            <p style="font-size:1.4rem; margin-bottom:40px;">
+                Descubre en 30 segundos cuánto puedes ahorrar con paneles solares
+            </p>
+            <a href="calculadora.html" class="btn-primary" style="background:white; color:var(--primary); padding:1.2rem 3rem; font-size:1.3rem;">
+                Calcular mi ahorro GRATIS
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 TuLuz - Energía Solar en Cuajimalpa de Morelos, CDMX</p>
+        </div>
+    </footer>
+
+    <script src="js/auth.js"></script>
+</body>
+</html>

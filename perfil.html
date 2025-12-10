@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Perfil - TuLuz</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/global.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo"><span>TuLuz</span> TuLuz</div>
+            <nav class="nav-links">
+                <a href="dashboard.html">Feed</a>
+                <a href="calculadora.html">Calculadora</a>
+                <a href="perfil.html" class="active">Perfil</a>
+            </nav>
+            <div class="auth-buttons" id="auth-buttons"></div>
+        </div>
+    </header>
+
+    <main class="container" style="padding:60px 0;">
+        <div style="background:white; padding:40px; border-radius:15px; max-width:600px; margin:0 auto; box-shadow:0 10px 30px rgba(0,0,0,0.1);">
+            <h2 style="text-align:center;">Mi Perfil</h2>
+            <div id="perfil-data" style="margin-top:30px;">
+                <p><strong>Nombre:</strong> <span id="nombre"></span></p>
+                <p><strong>Email:</strong> <span id="email"></span></p>
+                <p><strong>Teléfono:</strong> <span id="telefono">No registrado</span></p>
+                <p><strong>Plan actual:</strong> <span id="plan"></span></p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 TuLuz. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/auth.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const user = JSON.parse(localStorage.getItem('tuluz_user'));
+            if (user) {
+                document.getElementById('nombre').textContent = user.nombre;
+                document.getElementById('email').textContent = user.email;
+                document.getElementById('plan').textContent = user.plan.charAt(0).toUpperCase() + user.plan.slice(1);
+            }
+        });
+    </script>
+</body>
+</html>

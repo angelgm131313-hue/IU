@@ -1,0 +1,53 @@
+/* ====================================
+   AUTH.CSS - Login y Registro
+   ==================================== */
+
+.auth-container {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 0;
+}
+
+.auth-card {
+    background: white;
+    padding: 3rem;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    width: 100%;
+    max-width: 460px;
+    text-align: center;
+}
+
+.auth-card h2 {
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+    color: var(--dark);
+}
+
+.auth-card p {
+    color: var(--text-light);
+    margin-bottom: 2rem;
+}
+
+.auth-card input {
+    width: 100%;
+    padding: 1rem 1.5rem;
+    margin: 0.8rem 0;
+    border: 1px solid #ddd;
+    border-radius: 50px;
+    font-size: 1rem;
+    transition: var(--transition);
+}
+
+.auth-card input:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(247, 183, 49, 0.2);
+}
+
+.auth-card button {
+    width: 100%;
+    margin-top: 1rem;
+}

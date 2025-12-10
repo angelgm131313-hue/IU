@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión - TuLuz</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo"><span>TuLuz</span> TuLuz</div>
+            <nav class="nav-links">
+                <a href="index.html">Inicio</a>
+                <a href="planes.html">Planes</a>
+            </nav>
+            <div class="auth-buttons">
+                <a href="registro.html" class="btn btn-register">Registrarse</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="auth-container">
+        <div class="auth-card">
+            <h2>Bienvenido de vuelta</h2>
+            <p>Inicia sesión para acceder a tu cuenta</p>
+
+            <form id="loginForm">
+                <input type="email" id="email" placeholder="Correo electrónico" required>
+                <input type="password" id="password" placeholder="Contraseña" required>
+                <button type="submit" class="btn-primary">Iniciar Sesión</button>
+            </form>
+
+            <p class="text-center" style="margin-top: 20px; color: #666;">
+                ¿No tienes cuenta? <a href="registro.html" style="color: var(--primary); font-weight: 600;">Regístrate aquí</a>
+            </p>
+        </div>
+    </main>
+
+    <script>
+        // Login con manejo de errores mejorado
+        document.getElementById('loginForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const email = document.getElementById('email').value.trim();
+            const password = document.getElementById('password').value;
+
+            if (!email || !password) {
+                alert('Por favor completa todos los campos');
+                return;
+            }
+
+            try {
+                const response = await fetch('api/api_login.php', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({ email, password })
+                });
+
+                const data = await response.json();
+
+                if (data.status === 'success') {
+                    // Guardar sesión
+                    localStorage.setItem('tuluz_token', data.token);
+                    localStorage.setItem('tuluz_user', JSON.stringify(data.user));
+                    
+                    // Redirigir al dashboard
+                    window.location.href = 'dashboard.html';
+                } else {
+                    alert(data.message || 'Credenciales incorrectas');
+                }
+            } catch (error) {
+                console.error('Error:', error);
+                alert('Error de conexión. ¿Está encendido XAMPP/WAMP?');
+            }
+        });
+    </script>
+</body>
+</html>
